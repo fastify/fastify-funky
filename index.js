@@ -53,7 +53,7 @@ function isTask (value) {
 }
 
 module.exports = fp(fastifyFunky, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/funky'
 })
 module.exports.default = fastifyFunky
