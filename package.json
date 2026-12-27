@@ -48,7 +48,7 @@
     "fastify": "^6.0.0-alpha.6",
     "fp-ts": "^2.11.2",
     "neostandard": "^0.13.0",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   },
   "homepage": "https://github.com/fastify/fastify-funky",
   "funding": [
