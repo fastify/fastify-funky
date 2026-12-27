@@ -36,7 +36,7 @@
     "lint:fix": "eslint --fix",
     "test": "npm run test:unit && npm run test:typescript",
     "test:unit": "c8 --100 node --test",
-    "test:typescript": "tstyche"
+    "test:typescript": "tstyche --target \">=6.0 <8.0\""
   },
   "dependencies": {
     "fastify-plugin": "^7.0.0-rc.0"
